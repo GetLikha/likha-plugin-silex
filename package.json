@@ -1,0 +1,15 @@
+{
+  "name": "@getlikha/likha-plugin-silex",
+  "version": "0.1.0",
+  "description": "Bidirectional Silex V3 (website.json) import & export connector for Likha Web.",
+  "type": "module",
+  "main": "src/index.ts",
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GetLikha/likha-plugin-silex.git"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
